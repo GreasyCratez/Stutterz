@@ -85,8 +85,8 @@ logo or name anywhere.
 0.1.2 built 2026-12-06: the woodpecker taken off the playing pages, and the wet level fixed (MIX is plain equal power,
 GLITCH + FREEZE together sum at equal power; 12 % MIX now sits within 0.3 dB of bypass). The 0.1.1 reskin is on the
 Key 61; 0.1.2 is not installed yet.
-0.1.2 is the first public release (GitHub + OpenMPC catalog, 2026-12-06), offline-tested only: it lists without the
-Verified badge until it has been played on an MPC and recorded in `tested.json`.
+0.1.2 is the first public release (GitHub + OpenMPC catalog, 2026-12-06). Verified working on the MPC Key 61
+(MPC OS 3.10.1.12) 2026-12-06, recorded in `tested.json`.
 0.1.2 also level-matched against bypass (2026-12-06, trims only, no version bump): Level 42 on Sub Synth, 52 on Complex Couple, 40 on Bent: Bit Rot. Ducked Echo sits at -4.9 dB, inside the window. Not installed.
 
 Built and tested offline 2026-12-06 (python tools/build_all.py: DSP tests, validator 0 errors / 0 warnings, native + arm32 +

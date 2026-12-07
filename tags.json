@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "stutterz",
+  "kind": "effect",
+  "style": "glitch-performance",
+  "family": "Loop",
+  "tags": ["glitch", "stutter", "freeze", "tempo-sync", "octave", "circuit-bent", "pedal-style"],
+  "clap": ["audio-effect", "glitch", "delay", "stereo"],
+  "vst3": "Fx|Delay"
+}

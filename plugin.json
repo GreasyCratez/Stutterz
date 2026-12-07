@@ -1,0 +1,28 @@
+{
+  "name": "Stutterz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Sttz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "STUTTERZ",
+  "knobs": [
+    { "parameter": 1, "label": "Size" },
+    { "parameter": 5, "label": "Mix" },
+    { "parameter": 2, "label": "Error" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 6, "label": "Sustain" },
+    { "parameter": 9, "label": "Octave" },
+    { "parameter": 10, "label": "Texture" }
+  ],
+  "file32": "VST/stutterz-arm32.so",
+  "file64": "VST/stutterz-arm64.so",
+  "description": "A dynamic glitch / freeze sampler: it listens to your playing, captures a moment and either repeats it (Glitch) or sustains it (Freeze), with octave, texture, animate, errors, ducking and sidechain, in the style of the Onward pedal. Every control sits on the pedal's own MIDI CC values.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

@@ -6,6 +6,8 @@ reduction or soft-clip drive), vibrato / chorus, three kinds of random errors, d
 two preset slots, and a circuit-bent BENT page. Modelled on the Onward pedal (a GreasyCratez recreation: our own
 code, no brand, logo or text of the original anywhere in the plugin).
 
+![Stutterz, PEDAL page and options](docs/screenshots/stutterz.png)
+
 - uid `Sttz`, version 0.1.2, effect (stereo in / stereo out), BENT rev GC-38 (peach board, a woodpecker in the copper).
 - Needs MPC OS 3.10.1 or later with External Plugin Support on. On the MPC Sample it runs as Knob FX (see below).
 

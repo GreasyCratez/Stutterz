@@ -8,7 +8,7 @@ code, no brand, logo or text of the original anywhere in the plugin).
 
 ![Stutterz, PEDAL page and options](docs/screenshots/stutterz.png)
 
-- uid `Sttz`, version 0.1.2, effect (stereo in / stereo out), BENT rev GC-38 (peach board, a woodpecker in the copper).
+- uid `Sttz`, version 0.1.3, effect (stereo in / stereo out), BENT rev GC-38 (peach board, a woodpecker in the copper).
 - Needs MPC OS 3.10.1 or later with External Plugin Support on. On the MPC Sample it runs as Knob FX (see below).
 
 ## Controls (the pedal's own layout, three vertical strips)
@@ -103,6 +103,10 @@ Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and
 [X @GreasyCratez](https://x.com/GreasyCratez) · [Instagram @greasy.wtf](https://instagram.com/greasy.wtf),
 or post it in #show-and-tell on [Discord](https://greasy.wtf/discord).
 All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).
+
+## Changes
+
+* **0.1.3** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 
 ## Licence
 

@@ -93,3 +93,11 @@ family's other boards; see the BENT guide. Rev GC-38 was free on disk on 2026-12
 Vertical Q-Link columns of four, one per strip, knobs above the toggle above the footswitch. The hidden panel mirrors the
 face: each column holds the options hiding under that strip, routing toggles at the toggle height, and the bottom row holds
 Dry Kill, LEVEL (ours) and Trails. The LOCK buttons sit above each footswitch LED (touch only, not Q-Link controls).
+
+## 3D face (0.2.0, 2026-12-22)
+
+Skin only; `skins/Q-Links.json` is byte-identical to 0.1.4's. PEDAL and HIDDEN are one baked page: `tools/face3d.py` holds the
+artwork and the flat positions, `tools/stomp3d/` is the family kit (its README has the loop), `tools/chassis/` the checked-in
+results. Re-bake with `python tools/stomp3d/bake.py` (Blender 5.1); `build_all.py` never needs Blender. TIMING, CONDITION and
+PLAYBACK fill their strip and run a little to the right. The wordmark spans all three strips and stands 4 px left of centre,
+so the Q-Link frames pass between its letters.
